@@ -18,45 +18,45 @@
     "prev_close": 50182.9
   },
   "^FTSE": {
-    "price": 10698.81,
-    "change": 89.51000000000022,
-    "change_pct": 0.84,
-    "prev_close": 10609.3
+    "price": 10736.48,
+    "change": 37.67000000000007,
+    "change_pct": 0.35,
+    "prev_close": 10698.81
   },
   "^GDAXI": {
-    "price": 25441.24,
-    "change": 225.7400000000016,
-    "change_pct": 0.9,
-    "prev_close": 25215.5
+    "price": 25515.53,
+    "change": 74.28999999999724,
+    "change_pct": 0.29,
+    "prev_close": 25441.24
   },
   "^FCHI": {
-    "price": 8156.09,
-    "change": 47.350000000000364,
-    "change_pct": 0.58,
-    "prev_close": 8108.74
+    "price": 8180.23,
+    "change": 24.139999999999418,
+    "change_pct": 0.3,
+    "prev_close": 8156.09
   },
   "^N225": {
-    "price": 59465.29,
-    "change": 754.1800000000003,
-    "change_pct": 1.28,
+    "price": 60070.75,
+    "change": 1359.6399999999994,
+    "change_pct": 2.32,
     "prev_close": 58711.11
   },
   "GC=F": {
-    "price": 3688.2,
-    "change": 19.699999999999818,
-    "change_pct": 0.54,
+    "price": 3677.7,
+    "change": 9.199999999999818,
+    "change_pct": 0.25,
     "prev_close": 3668.5
   },
   "SI=F": {
-    "price": 44.125,
-    "change": 0.4230000000000018,
-    "change_pct": 0.97,
+    "price": 44.02,
+    "change": 0.31800000000000495,
+    "change_pct": 0.73,
     "prev_close": 43.702
   },
   "CL=F": {
-    "price": 83.4,
-    "change": 0.3200000000000074,
-    "change_pct": 0.39,
+    "price": 83.9,
+    "change": 0.8200000000000074,
+    "change_pct": 0.99,
     "prev_close": 83.08
   },
   "AAPL": {
@@ -120,16 +120,16 @@
     "prev_close": 67.36
   },
   "BTC-USD": {
-    "price": 60398.15,
-    "change": 444.4939999999988,
-    "change_pct": 0.74,
+    "price": 59760.51,
+    "change": -193.14600000000064,
+    "change_pct": -0.32,
     "prev_close": 59953.656
   },
   "ETH-USD": {
-    "price": 1671.3,
-    "change": 16.731599999999844,
-    "change_pct": 1.01,
+    "price": 1663.23,
+    "change": 8.661599999999908,
+    "change_pct": 0.52,
     "prev_close": 1654.5684
   },
-  "_updated": "2026-11-30T02:56:40.496487"
+  "_updated": "2026-11-30T12:54:34.464198"
 }
