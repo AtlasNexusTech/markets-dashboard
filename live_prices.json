@@ -1,135 +1,135 @@
 {
   "^GSPC": {
-    "price": 7344.73,
-    "change": 47.23999999999978,
-    "change_pct": 0.65,
-    "prev_close": 7297.49
+    "price": 7404.2,
+    "change": 59.470000000000255,
+    "change_pct": 0.81,
+    "prev_close": 7344.73
   },
   "^IXIC": {
-    "price": 24479.207,
-    "change": 349.7069999999985,
-    "change_pct": 1.45,
-    "prev_close": 24129.5
+    "price": 24800.047,
+    "change": 320.84000000000015,
+    "change_pct": 1.31,
+    "prev_close": 24479.207
   },
   "^DJI": {
-    "price": 50823.73,
-    "change": 48.79000000000087,
-    "change_pct": 0.1,
-    "prev_close": 50774.94
+    "price": 50935.33,
+    "change": 111.59999999999854,
+    "change_pct": 0.22,
+    "prev_close": 50823.73
   },
   "^FTSE": {
-    "price": 10695.16,
-    "change": -3.649999999999636,
-    "change_pct": -0.03,
-    "prev_close": 10698.81
+    "price": 10785.39,
+    "change": 90.22999999999956,
+    "change_pct": 0.84,
+    "prev_close": 10695.16
   },
   "^GDAXI": {
-    "price": 25373.68,
-    "change": -67.56000000000131,
-    "change_pct": -0.27,
-    "prev_close": 25441.24
+    "price": 25558.8,
+    "change": 185.11999999999898,
+    "change_pct": 0.73,
+    "prev_close": 25373.68
   },
   "^FCHI": {
-    "price": 8150.11,
-    "change": -5.980000000000473,
-    "change_pct": -0.07,
-    "prev_close": 8156.09
+    "price": 8217.69,
+    "change": 67.58000000000084,
+    "change_pct": 0.83,
+    "prev_close": 8150.11
   },
   "^N225": {
-    "price": 60454.41,
-    "change": 383.6600000000035,
-    "change_pct": 0.64,
+    "price": 60355.85,
+    "change": 285.09999999999854,
+    "change_pct": 0.47,
     "prev_close": 60070.75
   },
   "GC=F": {
-    "price": 3642.4,
-    "change": -23.40000000000009,
-    "change_pct": -0.64,
+    "price": 3630.1,
+    "change": -35.70000000000027,
+    "change_pct": -0.97,
     "prev_close": 3665.8
   },
   "SI=F": {
-    "price": 43.405,
-    "change": -0.015999999999998238,
-    "change_pct": -0.04,
+    "price": 43.345,
+    "change": -0.07600000000000051,
+    "change_pct": -0.18,
     "prev_close": 43.421
   },
   "CL=F": {
-    "price": 83.05,
-    "change": 0.6499999999999915,
-    "change_pct": 0.79,
+    "price": 86.22,
+    "change": 3.819999999999993,
+    "change_pct": 4.64,
     "prev_close": 82.4
   },
   "AAPL": {
-    "price": 354.0,
-    "change": -4.5400000000000205,
-    "change_pct": -1.27,
-    "prev_close": 358.54
+    "price": 351.19,
+    "change": -2.8100000000000023,
+    "change_pct": -0.79,
+    "prev_close": 354.0
   },
   "MSFT": {
-    "price": 487.2,
-    "change": -5.650000000000034,
-    "change_pct": -1.15,
-    "prev_close": 492.85
+    "price": 475.46,
+    "change": -11.740000000000009,
+    "change_pct": -2.41,
+    "prev_close": 487.2
   },
   "NVDA": {
-    "price": 152.55,
-    "change": 2.0600000000000023,
-    "change_pct": 1.37,
-    "prev_close": 150.49
+    "price": 156.67,
+    "change": 4.119999999999976,
+    "change_pct": 2.7,
+    "prev_close": 152.55
   },
   "TSLA": {
-    "price": 413.73,
-    "change": 13.730000000000018,
-    "change_pct": 3.43,
-    "prev_close": 400.0
+    "price": 424.46,
+    "change": 10.729999999999961,
+    "change_pct": 2.59,
+    "prev_close": 413.73
   },
   "GOOGL": {
-    "price": 295.16,
-    "change": 20.200000000000045,
-    "change_pct": 7.35,
-    "prev_close": 274.96
+    "price": 299.975,
+    "change": 4.814999999999998,
+    "change_pct": 1.63,
+    "prev_close": 295.16
   },
   "AMZN": {
-    "price": 258.74,
-    "change": 4.6200000000000045,
-    "change_pct": 1.82,
-    "prev_close": 254.12
+    "price": 262.48,
+    "change": 3.740000000000009,
+    "change_pct": 1.45,
+    "prev_close": 258.74
   },
   "SPY": {
-    "price": 732.92,
-    "change": 4.599999999999909,
-    "change_pct": 0.63,
-    "prev_close": 728.32
+    "price": 739.05,
+    "change": 6.1299999999999955,
+    "change_pct": 0.84,
+    "prev_close": 732.92
   },
   "QQQ": {
-    "price": 658.15,
-    "change": 7.159999999999968,
-    "change_pct": 1.1,
-    "prev_close": 650.99
+    "price": 670.01,
+    "change": 11.860000000000014,
+    "change_pct": 1.8,
+    "prev_close": 658.15
   },
   "GLD": {
-    "price": 332.15,
-    "change": -2.25,
-    "change_pct": -0.67,
-    "prev_close": 334.4
+    "price": 330.62,
+    "change": -1.5299999999999727,
+    "change_pct": -0.46,
+    "prev_close": 332.15
   },
   "ARKK": {
-    "price": 71.47,
-    "change": 1.9699999999999989,
-    "change_pct": 2.83,
-    "prev_close": 69.5
+    "price": 73.81,
+    "change": 2.3400000000000034,
+    "change_pct": 3.27,
+    "prev_close": 71.47
   },
   "BTC-USD": {
-    "price": 60247.89,
-    "change": 705.8819999999978,
-    "change_pct": 1.19,
+    "price": 60267.56,
+    "change": 725.551999999996,
+    "change_pct": 1.22,
     "prev_close": 59542.008
   },
   "ETH-USD": {
-    "price": 1696.77,
-    "change": 33.51980000000003,
-    "change_pct": 2.02,
+    "price": 1678.0,
+    "change": 14.74980000000005,
+    "change_pct": 0.89,
     "prev_close": 1663.2502
   },
-  "_updated": "2026-12-01T03:22:28.036410"
+  "_updated": "2026-12-01T21:37:57.271958"
 }
