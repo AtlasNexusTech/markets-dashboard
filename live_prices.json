@@ -7,27 +7,27 @@
   },
   "^IXIC": {
     "price": 24186.78,
-    "change": -586.2400000000016,
+    "change": -586.2200000000012,
     "change_pct": -2.37,
-    "prev_close": 24773.02
+    "prev_close": 24773.0
   },
   "^DJI": {
     "price": 50760.79,
-    "change": -396.08000000000175,
+    "change": -396.1100000000006,
     "change_pct": -0.77,
-    "prev_close": 51156.87
+    "prev_close": 51156.9
   },
   "^FTSE": {
     "price": 10976.26,
-    "change": 49.73999999999978,
+    "change": 49.76000000000022,
     "change_pct": 0.46,
-    "prev_close": 10926.52
+    "prev_close": 10926.5
   },
   "^GDAXI": {
     "price": 25917.05,
-    "change": 104.36999999999898,
+    "change": 104.34999999999854,
     "change_pct": 0.4,
-    "prev_close": 25812.68
+    "prev_close": 25812.7
   },
   "^FCHI": {
     "price": 8347.4,
@@ -42,21 +42,21 @@
     "prev_close": 61609.9
   },
   "GC=F": {
-    "price": 3820.1,
-    "change": 49.19999999999982,
-    "change_pct": 1.3,
+    "price": 3783.3,
+    "change": 12.400000000000091,
+    "change_pct": 0.33,
     "prev_close": 3770.9
   },
   "SI=F": {
-    "price": 46.5,
-    "change": 0.11699999999999733,
-    "change_pct": 0.25,
+    "price": 46.123,
+    "change": -0.2600000000000051,
+    "change_pct": -0.56,
     "prev_close": 46.383
   },
   "CL=F": {
-    "price": 83.07,
-    "change": -1.2900000000000063,
-    "change_pct": -1.53,
+    "price": 83.15,
+    "change": -1.2099999999999937,
+    "change_pct": -1.43,
     "prev_close": 84.36
   },
   "AAPL": {
@@ -120,16 +120,16 @@
     "prev_close": 74.61
   },
   "BTC-USD": {
-    "price": 44502.67,
-    "change": -916.7400000000052,
-    "change_pct": -2.02,
+    "price": 45126.53,
+    "change": -292.88000000000466,
+    "change_pct": -0.64,
     "prev_close": 45419.41
   },
   "ETH-USD": {
-    "price": 1394.16,
-    "change": -18.93529999999987,
-    "change_pct": -1.34,
+    "price": 1407.41,
+    "change": -5.68529999999987,
+    "change_pct": -0.4,
     "prev_close": 1413.0953
   },
-  "_updated": "2026-12-05T01:10:43.034925"
+  "_updated": "2026-12-05T08:59:29.554081"
 }
