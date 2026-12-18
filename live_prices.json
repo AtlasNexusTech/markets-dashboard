@@ -18,22 +18,22 @@
     "prev_close": 47916.4
   },
   "^FTSE": {
-    "price": 10596.25,
-    "change": 99.64999999999964,
-    "change_pct": 0.95,
-    "prev_close": 10496.6
+    "price": 10627.15,
+    "change": 30.899999999999636,
+    "change_pct": 0.29,
+    "prev_close": 10596.25
   },
   "^GDAXI": {
-    "price": 25175.51,
-    "change": 352.10999999999694,
-    "change_pct": 1.42,
-    "prev_close": 24823.4
+    "price": 25295.92,
+    "change": 120.40999999999985,
+    "change_pct": 0.48,
+    "prev_close": 25175.51
   },
   "^FCHI": {
-    "price": 8074.45,
-    "change": 61.5,
-    "change_pct": 0.77,
-    "prev_close": 8012.95
+    "price": 8108.84,
+    "change": 34.39000000000033,
+    "change_pct": 0.43,
+    "prev_close": 8074.45
   },
   "^N225": {
     "price": 60482.35,
@@ -42,21 +42,21 @@
     "prev_close": 59765.96
   },
   "GC=F": {
-    "price": 3688.8,
-    "change": -45.79999999999973,
-    "change_pct": -1.23,
+    "price": 3657.3,
+    "change": -77.29999999999973,
+    "change_pct": -2.07,
     "prev_close": 3734.6
   },
   "SI=F": {
-    "price": 42.875,
-    "change": -0.8470000000000013,
-    "change_pct": -1.94,
+    "price": 42.54,
+    "change": -1.1820000000000022,
+    "change_pct": -2.7,
     "prev_close": 43.722
   },
   "CL=F": {
-    "price": 80.67,
-    "change": -0.23999999999999488,
-    "change_pct": -0.3,
+    "price": 80.79,
+    "change": -0.11999999999999034,
+    "change_pct": -0.15,
     "prev_close": 80.91
   },
   "AAPL": {
@@ -120,16 +120,16 @@
     "prev_close": 71.04
   },
   "BTC-USD": {
-    "price": 44823.0,
-    "change": 53.529999999998836,
-    "change_pct": 0.12,
+    "price": 44043.49,
+    "change": -725.9800000000032,
+    "change_pct": -1.62,
     "prev_close": 44769.47
   },
   "ETH-USD": {
-    "price": 1429.07,
-    "change": -6.0784000000001015,
-    "change_pct": -0.42,
+    "price": 1424.14,
+    "change": -11.008399999999938,
+    "change_pct": -0.77,
     "prev_close": 1435.1484
   },
-  "_updated": "2026-12-18T07:18:57.525079"
+  "_updated": "2026-12-18T14:01:38.736538"
 }
