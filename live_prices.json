@@ -13,21 +13,21 @@
   },
   "^DJI": {
     "price": 49574.63,
-    "change": 600.8399999999965,
+    "change": 600.8299999999945,
     "change_pct": 1.23,
-    "prev_close": 48973.79
+    "prev_close": 48973.8
   },
   "^FTSE": {
     "price": 10684.84,
-    "change": 88.59000000000015,
+    "change": 88.54000000000087,
     "change_pct": 0.84,
-    "prev_close": 10596.25
+    "prev_close": 10596.3
   },
   "^GDAXI": {
     "price": 25464.88,
-    "change": 289.3700000000026,
+    "change": 289.380000000001,
     "change_pct": 1.15,
-    "prev_close": 25175.51
+    "prev_close": 25175.5
   },
   "^FCHI": {
     "price": 8154.31,
@@ -37,26 +37,26 @@
   },
   "^N225": {
     "price": 60482.35,
-    "change": 716.3899999999994,
+    "change": 716.3499999999985,
     "change_pct": 1.2,
-    "prev_close": 59765.96
+    "prev_close": 59766.0
   },
   "GC=F": {
-    "price": 3675.1,
-    "change": -59.5,
-    "change_pct": -1.59,
+    "price": 3677.9,
+    "change": -56.69999999999982,
+    "change_pct": -1.52,
     "prev_close": 3734.6
   },
   "SI=F": {
-    "price": 43.105,
-    "change": -0.6170000000000044,
-    "change_pct": -1.41,
+    "price": 43.139,
+    "change": -0.5829999999999984,
+    "change_pct": -1.33,
     "prev_close": 43.722
   },
   "CL=F": {
-    "price": 81.05,
-    "change": 0.14000000000000057,
-    "change_pct": 0.17,
+    "price": 80.69,
+    "change": -0.21999999999999886,
+    "change_pct": -0.27,
     "prev_close": 80.91
   },
   "AAPL": {
@@ -120,16 +120,16 @@
     "prev_close": 74.97
   },
   "BTC-USD": {
-    "price": 46708.36,
-    "change": 1005.6299999999974,
-    "change_pct": 2.2,
+    "price": 47005.22,
+    "change": 1302.489999999998,
+    "change_pct": 2.85,
     "prev_close": 45702.73
   },
   "ETH-USD": {
-    "price": 1555.54,
-    "change": 40.72910000000002,
-    "change_pct": 2.69,
+    "price": 1563.84,
+    "change": 49.02909999999997,
+    "change_pct": 3.24,
     "prev_close": 1514.8109
   },
-  "_updated": "2026-12-19T01:29:54.617403"
+  "_updated": "2026-12-19T06:50:28.807669"
 }
