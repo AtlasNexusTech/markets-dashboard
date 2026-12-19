@@ -19,9 +19,9 @@
   },
   "^FTSE": {
     "price": 10684.84,
-    "change": 88.54000000000087,
+    "change": 88.63999999999942,
     "change_pct": 0.84,
-    "prev_close": 10596.3
+    "prev_close": 10596.2
   },
   "^GDAXI": {
     "price": 25464.88,
@@ -120,16 +120,16 @@
     "prev_close": 74.97
   },
   "BTC-USD": {
-    "price": 47005.22,
-    "change": 1302.489999999998,
-    "change_pct": 2.85,
+    "price": 47202.44,
+    "change": 1499.7099999999991,
+    "change_pct": 3.28,
     "prev_close": 45702.73
   },
   "ETH-USD": {
-    "price": 1563.84,
-    "change": 49.02909999999997,
-    "change_pct": 3.24,
+    "price": 1562.42,
+    "change": 47.609100000000126,
+    "change_pct": 3.14,
     "prev_close": 1514.8109
   },
-  "_updated": "2026-12-19T06:50:28.807669"
+  "_updated": "2026-12-19T12:49:45.700920"
 }
