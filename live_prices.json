@@ -7,9 +7,9 @@
   },
   "^IXIC": {
     "price": 24888.18,
-    "change": 468.0040000000008,
+    "change": 467.97999999999956,
     "change_pct": 1.92,
-    "prev_close": 24420.176
+    "prev_close": 24420.2
   },
   "^DJI": {
     "price": 49574.63,
@@ -120,16 +120,16 @@
     "prev_close": 74.97
   },
   "BTC-USD": {
-    "price": 47202.44,
-    "change": 1499.7099999999991,
-    "change_pct": 3.28,
+    "price": 47159.99,
+    "change": 1457.2599999999948,
+    "change_pct": 3.19,
     "prev_close": 45702.73
   },
   "ETH-USD": {
-    "price": 1562.42,
-    "change": 47.609100000000126,
-    "change_pct": 3.14,
+    "price": 1561.14,
+    "change": 46.32910000000015,
+    "change_pct": 3.06,
     "prev_close": 1514.8109
   },
-  "_updated": "2026-12-19T12:49:45.700920"
+  "_updated": "2026-12-19T17:21:36.794956"
 }
