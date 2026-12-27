@@ -25,9 +25,9 @@
   },
   "^GDAXI": {
     "price": 26305.62,
-    "change": 365.6899999999987,
+    "change": 365.7199999999975,
     "change_pct": 1.41,
-    "prev_close": 25939.93
+    "prev_close": 25939.9
   },
   "^FCHI": {
     "price": 8382.2,
@@ -120,16 +120,16 @@
     "prev_close": 76.74
   },
   "BTC-USD": {
-    "price": 49693.7,
-    "change": 396.2350000000006,
-    "change_pct": 0.8,
+    "price": 49852.05,
+    "change": 554.5850000000064,
+    "change_pct": 1.12,
     "prev_close": 49297.465
   },
   "ETH-USD": {
-    "price": 1592.76,
-    "change": 14.682099999999991,
-    "change_pct": 0.93,
+    "price": 1594.15,
+    "change": 16.07210000000009,
+    "change_pct": 1.02,
     "prev_close": 1578.0779
   },
-  "_updated": "2026-12-27T09:38:07.153154"
+  "_updated": "2026-12-27T16:36:40.250515"
 }
