@@ -36,27 +36,27 @@
     "prev_close": 8355.68
   },
   "^N225": {
-    "price": 60023.84,
-    "change": -221.20000000000437,
-    "change_pct": -0.37,
+    "price": 59947.27,
+    "change": -297.7700000000041,
+    "change_pct": -0.49,
     "prev_close": 60245.04
   },
   "GC=F": {
-    "price": 3633.1,
-    "change": -13.599999999999909,
-    "change_pct": -0.37,
+    "price": 3613.1,
+    "change": -33.59999999999991,
+    "change_pct": -0.92,
     "prev_close": 3646.7
   },
   "SI=F": {
-    "price": 42.79,
-    "change": 0.036999999999999034,
-    "change_pct": 0.09,
+    "price": 41.945,
+    "change": -0.8079999999999998,
+    "change_pct": -1.89,
     "prev_close": 42.753
   },
   "CL=F": {
-    "price": 80.27,
-    "change": -0.6600000000000108,
-    "change_pct": -0.82,
+    "price": 81.2,
+    "change": 0.269999999999996,
+    "change_pct": 0.33,
     "prev_close": 80.93
   },
   "AAPL": {
@@ -120,16 +120,16 @@
     "prev_close": 76.74
   },
   "BTC-USD": {
-    "price": 49073.16,
-    "change": -168.10599999999977,
-    "change_pct": -0.34,
+    "price": 47879.81,
+    "change": -1361.4560000000056,
+    "change_pct": -2.76,
     "prev_close": 49241.266
   },
   "ETH-USD": {
-    "price": 1572.36,
-    "change": -5.286600000000135,
-    "change_pct": -0.34,
+    "price": 1530.9,
+    "change": -46.746599999999944,
+    "change_pct": -2.96,
     "prev_close": 1577.6466
   },
-  "_updated": "2026-12-28T00:41:34.212811"
+  "_updated": "2026-12-28T07:25:23.236134"
 }
