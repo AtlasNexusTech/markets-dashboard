@@ -13,50 +13,50 @@
   },
   "^DJI": {
     "price": 50455.94,
-    "change": -25.979999999995925,
+    "change": -25.959999999999127,
     "change_pct": -0.05,
-    "prev_close": 50481.92
+    "prev_close": 50481.9
   },
   "^FTSE": {
-    "price": 10945.47,
-    "change": 7.469999999999345,
-    "change_pct": 0.07,
-    "prev_close": 10938.0
+    "price": 10979.28,
+    "change": 33.81000000000131,
+    "change_pct": 0.31,
+    "prev_close": 10945.47
   },
   "^GDAXI": {
-    "price": 26493.64,
-    "change": 39.05999999999767,
-    "change_pct": 0.15,
-    "prev_close": 26454.58
+    "price": 26629.94,
+    "change": 136.29999999999927,
+    "change_pct": 0.51,
+    "prev_close": 26493.64
   },
   "^FCHI": {
-    "price": 8396.09,
-    "change": -5.069999999999709,
-    "change_pct": -0.06,
-    "prev_close": 8401.16
+    "price": 8413.91,
+    "change": 17.81999999999971,
+    "change_pct": 0.21,
+    "prev_close": 8396.09
   },
   "^N225": {
-    "price": 60985.36,
-    "change": 229.5500000000029,
-    "change_pct": 0.38,
+    "price": 61060.46,
+    "change": 304.65000000000146,
+    "change_pct": 0.5,
     "prev_close": 60755.81
   },
   "GC=F": {
-    "price": 3559.8,
-    "change": -4.399999999999636,
-    "change_pct": -0.12,
+    "price": 3559.1,
+    "change": -5.099999999999909,
+    "change_pct": -0.14,
     "prev_close": 3564.2
   },
   "SI=F": {
-    "price": 41.375,
-    "change": -0.09700000000000131,
-    "change_pct": -0.23,
+    "price": 41.255,
+    "change": -0.21699999999999875,
+    "change_pct": -0.52,
     "prev_close": 41.472
   },
   "CL=F": {
-    "price": 78.28,
-    "change": -0.6500000000000057,
-    "change_pct": -0.82,
+    "price": 77.22,
+    "change": -1.710000000000008,
+    "change_pct": -2.17,
     "prev_close": 78.93
   },
   "AAPL": {
@@ -120,16 +120,16 @@
     "prev_close": 76.01
   },
   "BTC-USD": {
-    "price": 48056.34,
-    "change": 22.61699999999837,
-    "change_pct": 0.05,
+    "price": 48606.65,
+    "change": 572.9270000000033,
+    "change_pct": 1.19,
     "prev_close": 48033.723
   },
   "ETH-USD": {
-    "price": 1540.98,
-    "change": 4.7077999999999065,
-    "change_pct": 0.31,
+    "price": 1572.83,
+    "change": 36.557799999999816,
+    "change_pct": 2.38,
     "prev_close": 1536.2722
   },
-  "_updated": "2026-12-30T02:54:06.780231"
+  "_updated": "2026-12-30T10:04:52.975378"
 }
