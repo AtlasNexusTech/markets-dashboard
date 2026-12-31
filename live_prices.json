@@ -13,15 +13,15 @@
   },
   "^DJI": {
     "price": 49962.51,
-    "change": -493.4300000000003,
+    "change": -493.3899999999994,
     "change_pct": -0.98,
-    "prev_close": 50455.94
+    "prev_close": 50455.9
   },
   "^FTSE": {
-    "price": 10948.63,
-    "change": 3.1599999999998545,
-    "change_pct": 0.03,
-    "prev_close": 10945.47
+    "price": 10950.71,
+    "change": 2.0799999999999272,
+    "change_pct": 0.02,
+    "prev_close": 10948.63
   },
   "^GDAXI": {
     "price": 26585.06,
@@ -30,10 +30,10 @@
     "prev_close": 26493.64
   },
   "^FCHI": {
-    "price": 8405.01,
-    "change": 8.920000000000073,
-    "change_pct": 0.11,
-    "prev_close": 8396.09
+    "price": 8355.66,
+    "change": -49.350000000000364,
+    "change_pct": -0.59,
+    "prev_close": 8405.01
   },
   "^N225": {
     "price": 61060.46,
@@ -42,21 +42,21 @@
     "prev_close": 60755.81
   },
   "GC=F": {
-    "price": 3580.3,
-    "change": 16.100000000000364,
-    "change_pct": 0.45,
+    "price": 3563.6,
+    "change": -0.599999999999909,
+    "change_pct": -0.02,
     "prev_close": 3564.2
   },
   "SI=F": {
-    "price": 41.815,
-    "change": 0.3429999999999964,
-    "change_pct": 0.83,
+    "price": 42.215,
+    "change": 0.7430000000000021,
+    "change_pct": 1.79,
     "prev_close": 41.472
   },
   "CL=F": {
-    "price": 78.88,
-    "change": -0.05000000000001137,
-    "change_pct": -0.06,
+    "price": 81.06,
+    "change": 2.1299999999999955,
+    "change_pct": 2.7,
     "prev_close": 78.93
   },
   "AAPL": {
@@ -120,16 +120,16 @@
     "prev_close": 75.56
   },
   "BTC-USD": {
-    "price": 50783.43,
-    "change": 842.2699999999968,
-    "change_pct": 1.69,
+    "price": 51049.49,
+    "change": 1108.3299999999945,
+    "change_pct": 2.22,
     "prev_close": 49941.16
   },
   "ETH-USD": {
-    "price": 1638.13,
-    "change": 43.58580000000006,
-    "change_pct": 2.73,
+    "price": 1637.0,
+    "change": 42.455799999999954,
+    "change_pct": 2.66,
     "prev_close": 1594.5442
   },
-  "_updated": "2026-12-31T03:21:49.897369"
+  "_updated": "2026-12-31T11:17:51.302261"
 }
