@@ -120,16 +120,16 @@
     "prev_close": 74.67
   },
   "BTC-USD": {
-    "price": 48657.8,
-    "change": -664.637999999999,
-    "change_pct": -1.35,
-    "prev_close": 49322.438
+    "price": 47138.09,
+    "change": -199.35000000000582,
+    "change_pct": -0.42,
+    "prev_close": 47337.44
   },
   "ETH-USD": {
-    "price": 1599.4,
-    "change": 1.784800000000132,
-    "change_pct": 0.11,
-    "prev_close": 1597.6152
+    "price": 1545.91,
+    "change": -2.8133000000000266,
+    "change_pct": -0.18,
+    "prev_close": 1548.7233
   },
-  "_updated": "2027-01-01T20:54:53.117622"
+  "_updated": "2027-01-02T01:46:11.233206"
 }
